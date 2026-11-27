@@ -226,6 +226,7 @@
 				"standarddialogs-page-info-page-categories",
 				"standarddialogs-page-info-page-internal",
 				"standarddialogs-page-info-page-external",
+				"standarddialogs-page-info-page-interwiki",
 				"standarddialogs-page-info-page-images",
 				"standarddialogs-btn-done",
 				"standarddialogs-btn-cancel",
@@ -233,7 +234,8 @@
 				"standarddialogs-page-info-page-no-templates-label",
 				"standarddialogs-page-info-page-no-categories-label",
 				"standarddialogs-page-info-page-no-links-label",
-				"standarddialogs-page-info-page-no-extlinks-label"
+				"standarddialogs-page-info-page-no-extlinks-label",
+				"standarddialogs-page-info-page-no-iwlinks-label"
 			],
 			"dependencies": [
 				"oojs-ui-windows",
