@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
+			"Srf123",
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
 		]
 	},
-	"standarddialogs-delete-btn": "ಅಳಿಸು"
+	"standarddialogs-delete-btn": "ಅಳಿಸು",
+	"standarddialogs-page-info-page-language": "ಭಾಷೆ"
 }
