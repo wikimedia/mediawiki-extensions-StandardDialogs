@@ -68,5 +68,7 @@
 	"standarddialogs-protect-btn-label": "Protect",
 	"standarddialogs-purge-btn-label": "Refresh",
 	"standarddialogs-create-subpage-btn-label": "Create subpage",
-	"standarddialogs-create-subpage-btn-title": "Create subpage of $1"
+	"standarddialogs-create-subpage-btn-title": "Create subpage of $1",
+	"standarddialogs-page-info-page-interwiki": "Interwiki links",
+	"standarddialogs-page-info-page-no-iwlinks-label": "This page contains no interwiki links"
 }
