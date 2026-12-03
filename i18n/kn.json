@@ -6,5 +6,9 @@
 		]
 	},
 	"standarddialogs-page-info-page-language": "ಭಾಷೆ",
-	"standarddialogs-delete-btn": "ಅಳಿಸು"
+	"standarddialogs-delete-btn": "ಅಳಿಸು",
+	"standarddialogs-page-info-page-title": "ಶೀರ್ಷಿಕೆ",
+	"standarddialogs-page-info-page-categories": "ವರ್ಗಗಳು",
+	"standarddialogs-page-info-page-images": "ಚಿತ್ರಗಳು",
+	"standarddialogs-btn-done": "ಮುಗಿಯಿತು"
 }
