@@ -72,5 +72,7 @@
 	"standarddialogs-protect-btn-label": "Schützen",
 	"standarddialogs-purge-btn-label": "Neu laden",
 	"standarddialogs-create-subpage-btn-label": "Unterseite erstellen",
-	"standarddialogs-create-subpage-btn-title": "Unterseite von $1 erstellen"
+	"standarddialogs-create-subpage-btn-title": "Unterseite von $1 erstellen",
+	"standarddialogs-page-info-page-interwiki": "Interwiki-Links",
+	"standarddialogs-page-info-page-no-iwlinks-label": "Diese Seite enthält keine Interwiki-Links"
 }
