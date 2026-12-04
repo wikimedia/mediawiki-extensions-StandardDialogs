@@ -57,5 +57,7 @@
 	"standarddialogs-page-info-page-no-templates-label": "Ta stran ne vsebuje predlog",
 	"standarddialogs-page-info-page-no-categories-label": "Ta stran ne vsebuje kategorij",
 	"standarddialogs-page-info-page-no-links-label": "Ta stran ne vsebuje povezav",
-	"standarddialogs-page-info-page-no-extlinks-label": "Ta stran ne vsebuje zunanjih povezav"
+	"standarddialogs-page-info-page-no-extlinks-label": "Ta stran ne vsebuje zunanjih povezav",
+	"standarddialogs-page-info-page-interwiki": "Interviki povezave",
+	"standarddialogs-page-info-page-no-iwlinks-label": "Ta stran ne vsebuje interviki povezav"
 }
