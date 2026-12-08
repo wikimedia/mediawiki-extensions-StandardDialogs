@@ -13,5 +13,6 @@
 	"standarddialogs-delete-btn": "ಅಳಿಸು",
 	"standarddialogs-move-btn": "ಸ್ಥಳಾಂತರಿಸಿ",
 	"standarddialogs-move-title": "\"$1\" ಪುಟವನ್ನು ಸ್ಥಳಾಂತರಿಸಿ",
-	"standarddialogs-btn-done": "ಮುಗಿಯಿತು"
+	"standarddialogs-btn-done": "ಮುಗಿಯಿತು",
+	"standarddialogs-btn-cancel": "ರದ್ದುಮಾಡಿ"
 }
