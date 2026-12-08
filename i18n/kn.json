@@ -5,13 +5,13 @@
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
 		]
 	},
-	"standarddialogs-delete-btn": "ಅಳಿಸು",
-	"standarddialogs-page-info-page-language": "ಭಾಷೆ",
 	"standarddialogs-page-info-page-title": "ಶೀರ್ಷಿಕೆ",
+	"standarddialogs-page-info-page-language": "ಭಾಷೆ",
+	"standarddialogs-page-info-page-templates": "ಟೆಂಪ್ಲೇಟುಗಳು",
 	"standarddialogs-page-info-page-categories": "ವರ್ಗಗಳು",
 	"standarddialogs-page-info-page-images": "ಚಿತ್ರಗಳು",
-	"standarddialogs-btn-done": "ಮುಗಿಯಿತು",
+	"standarddialogs-delete-btn": "ಅಳಿಸು",
 	"standarddialogs-move-btn": "ಸ್ಥಳಾಂತರಿಸಿ",
 	"standarddialogs-move-title": "\"$1\" ಪುಟವನ್ನು ಸ್ಥಳಾಂತರಿಸಿ",
-	"standarddialogs-page-info-page-templates": "ಟೆಂಪ್ಲೇಟುಗಳು"
+	"standarddialogs-btn-done": "ಮುಗಿಯಿತು"
 }
