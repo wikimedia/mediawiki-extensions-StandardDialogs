@@ -51,10 +51,22 @@
 				"oojs"
 			]
 		},
+		"ext.standardDialogs.ui.plugins": {
+			"packageFiles": [
+				"StandardDialogs.ui/plugins.js",
+				{
+					"name": "StandardDialogs.ui/pluginModules.json",
+					"callback": "MediaWiki\\Extension\\StandardDialogs\\ClientConfig::makeDialogPluginModulesJson"
+				}
+			]
+		},
 		"ext.standardDialogs.ui.DeleteDialog": {
 			"scripts": [
 				"StandardDialogs.ui/BaseDialog.js",
 				"StandardDialogs.ui/DeleteDialog.js"
+			],
+			"styles": [
+				"StandardDialogs.ui/warnings.css"
 			],
 			"messages": [
 				"standarddialogs-delete-btn",
@@ -76,6 +88,7 @@
 				"standarddialogs-delete-btn-label"
 			],
 			"dependencies": [
+				"ext.standardDialogs.ui.plugins",
 				"oojs-ui-windows"
 			]
 		},
@@ -83,6 +96,9 @@
 			"scripts": [
 				"StandardDialogs.ui/BaseDialog.js",
 				"StandardDialogs.ui/MoveDialog.js"
+			],
+			"styles": [
+				"StandardDialogs.ui/warnings.css"
 			],
 			"messages": [
 				"standarddialogs-move-btn",
@@ -101,6 +117,7 @@
 				"standarddialogs-move-btn-label"
 			],
 			"dependencies": [
+				"ext.standardDialogs.ui.plugins",
 				"oojs-ui-windows",
 				"mediawiki.widgets",
 				"ext.oOJSPlus.widgets"
