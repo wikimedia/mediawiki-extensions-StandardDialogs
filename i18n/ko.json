@@ -74,5 +74,7 @@
 	"standarddialogs-new-page-btn-label": "만들기",
 	"standarddialogs-new-subpage-btn-label": "만들기",
 	"standarddialogs-protect-btn-label": "보호",
-	"standarddialogs-purge-btn-label": "새로 고침"
+	"standarddialogs-purge-btn-label": "새로 고침",
+	"standarddialogs-page-info-page-interwiki": "인터위키 링크",
+	"standarddialogs-page-info-page-no-iwlinks-label": "이 문서에는 인터위키 링크가 없습니다"
 }
